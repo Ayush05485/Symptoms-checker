@@ -1,0 +1,9 @@
+node_modules/
+frontend/node_modules/
+
+.env
+
+Backend/*.csv
+Backend/*.pkl
+
+output.csv
